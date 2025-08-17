@@ -1,0 +1,41 @@
+.heading-des{
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-left: 100px;
+}
+.btn{
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-left: 650px;
+}
+.sec-des{
+  display:flex;
+  flex-direction: column;
+  width: 200px;
+  gap:7px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  
+}
+.allsec-des{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap:20px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  
+
+
+
+}
+.cartitem-des{
+  display: flex;
+  flex-direction: row;
+  gap:2px;
+  width: 200px;
+}
